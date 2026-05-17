@@ -1,0 +1,26 @@
+{
+  "scores_dir": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/qwen-qwen3.5-plus-02-15_BASELINE_direct_model__glm-4.5_DR_graph_simple_qpt_2_maxiter_1",
+  "files": {
+    "normal": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/qwen-qwen3.5-plus-02-15_BASELINE_direct_model__glm-4.5_DR_graph_simple_qpt_2_maxiter_1/normal.jsonl",
+    "inverted": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/qwen-qwen3.5-plus-02-15_BASELINE_direct_model__glm-4.5_DR_graph_simple_qpt_2_maxiter_1/inverted.jsonl"
+  },
+  "models": {
+    "A": "qwen-qwen3.5-plus-02-15_BASELINE_direct_model",
+    "B": "z-ai-glm-4.5_DR_graph_simple_qpt_2_maxiter_1"
+  },
+  "totals": {
+    "pairs_considered": 289,
+    "missing_normal": 0,
+    "missing_inverted": 0
+  },
+  "wins": {
+    "qwen-qwen3.5-plus-02-15_BASELINE_direct_model": 123,
+    "z-ai-glm-4.5_DR_graph_simple_qpt_2_maxiter_1": 67,
+    "tie": 99
+  },
+  "win_rate": {
+    "qwen-qwen3.5-plus-02-15_BASELINE_direct_model": 0.42560553633217996,
+    "z-ai-glm-4.5_DR_graph_simple_qpt_2_maxiter_1": 0.23183391003460208,
+    "tie": 0.34256055363321797
+  }
+}
