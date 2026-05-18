@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "deep_researcher": "finam_deepresearch_local.graph:graph"
+  },
+  "env": ".env"
+}

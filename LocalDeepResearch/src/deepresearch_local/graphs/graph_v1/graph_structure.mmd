@@ -1,0 +1,16 @@
+flowchart TD
+    A[START: question] --> B[research_plan]
+    B --> C[select_next_task]
+    C --> D[generate_query]
+    D --> E[code_research]
+    E --> F[summarize_sources]
+    F -.-> S[(research_storage)]
+    F --> G[reflect_on_summary]
+    G -->|continue current task| D
+    G -->|task complete| H[update_and_store_task]
+    H -->|next task| C
+    H -->|all tasks complete| I[synthesize_final_answer]
+    S -.-> I
+    I --> J[critique_answer]
+    J --> K[improve_answer]
+    K --> L[END]

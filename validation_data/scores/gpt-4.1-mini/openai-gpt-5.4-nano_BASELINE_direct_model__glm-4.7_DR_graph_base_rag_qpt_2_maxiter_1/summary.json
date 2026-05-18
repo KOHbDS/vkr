@@ -1,0 +1,26 @@
+{
+  "scores_dir": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/openai-gpt-5.4-nano_BASELINE_direct_model__glm-4.7_DR_graph_base_rag_qpt_2_maxiter_1",
+  "files": {
+    "normal": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/openai-gpt-5.4-nano_BASELINE_direct_model__glm-4.7_DR_graph_base_rag_qpt_2_maxiter_1/normal.jsonl",
+    "inverted": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/openai-gpt-5.4-nano_BASELINE_direct_model__glm-4.7_DR_graph_base_rag_qpt_2_maxiter_1/inverted.jsonl"
+  },
+  "models": {
+    "A": "openai-gpt-5.4-nano_BASELINE_direct_model",
+    "B": "z-ai-glm-4.7_DR_graph_base_rag_qpt_2_maxiter_1"
+  },
+  "totals": {
+    "pairs_considered": 289,
+    "missing_normal": 0,
+    "missing_inverted": 0
+  },
+  "wins": {
+    "openai-gpt-5.4-nano_BASELINE_direct_model": 150,
+    "z-ai-glm-4.7_DR_graph_base_rag_qpt_2_maxiter_1": 67,
+    "tie": 72
+  },
+  "win_rate": {
+    "openai-gpt-5.4-nano_BASELINE_direct_model": 0.5190311418685121,
+    "z-ai-glm-4.7_DR_graph_base_rag_qpt_2_maxiter_1": 0.23183391003460208,
+    "tie": 0.2491349480968858
+  }
+}

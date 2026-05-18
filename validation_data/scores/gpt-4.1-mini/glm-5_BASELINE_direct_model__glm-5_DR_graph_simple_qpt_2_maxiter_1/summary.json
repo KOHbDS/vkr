@@ -1,0 +1,26 @@
+{
+  "scores_dir": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/glm-5_BASELINE_direct_model__glm-5_DR_graph_simple_qpt_2_maxiter_1",
+  "files": {
+    "normal": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/glm-5_BASELINE_direct_model__glm-5_DR_graph_simple_qpt_2_maxiter_1/normal.jsonl",
+    "inverted": "/workspace/stanishevskiy/CodeDeepResearch/validation_data/scores/glm-5_BASELINE_direct_model__glm-5_DR_graph_simple_qpt_2_maxiter_1/inverted.jsonl"
+  },
+  "models": {
+    "A": "z-ai-glm-5_BASELINE_direct_model",
+    "B": "z-ai-glm-5_DR_graph_simple_qpt_2_maxiter_1"
+  },
+  "totals": {
+    "pairs_considered": 289,
+    "missing_normal": 0,
+    "missing_inverted": 0
+  },
+  "wins": {
+    "z-ai-glm-5_BASELINE_direct_model": 78,
+    "z-ai-glm-5_DR_graph_simple_qpt_2_maxiter_1": 127,
+    "tie": 84
+  },
+  "win_rate": {
+    "z-ai-glm-5_BASELINE_direct_model": 0.2698961937716263,
+    "z-ai-glm-5_DR_graph_simple_qpt_2_maxiter_1": 0.43944636678200694,
+    "tie": 0.2906574394463668
+  }
+}
